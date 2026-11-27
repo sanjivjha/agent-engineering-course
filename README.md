@@ -1,5 +1,7 @@
 # Agent Engineering: from basics to the newest ideas
 
+[![labs](https://github.com/sanjivjha/agent-engineering-course/actions/workflows/labs.yml/badge.svg)](https://github.com/sanjivjha/agent-engineering-course/actions/workflows/labs.yml) ![python](https://img.shields.io/badge/python-3.10%2B-blue) ![deps](https://img.shields.io/badge/dependencies-none-brightgreen) ![license](https://img.shields.io/badge/license-MIT-lightgrey)
+
 A hands-on course for engineers who want to understand AI agents properly. It starts with one LLM call and builds up to harnesses, context engineering, guardrails, evals and self-improving agents.
 
 - **18 lessons in 6 levels.** Each has a short guide, a runnable lab, exercises, readings and self-check questions.
@@ -10,7 +12,8 @@ A hands-on course for engineers who want to understand AI agents properly. It st
 ## Quick start
 
 ```bash
-git clone <this repo> && cd agents_course
+git clone https://github.com/sanjivjha/agent-engineering-course.git
+cd agent-engineering-course
 python3 labs/l03_agent_loop.py            # Python 3.10+, nothing to install
 python3 tools/run_all_labs.py             # runs every lab in mock mode
 python3 tools/progress.py                 # your progress from TRACKER.md
@@ -82,4 +85,6 @@ TRACKER.md       master tracker: copy and tick
 
 ## License and credits
 
-Add a license before publishing (MIT is common for course code). Readings link to their original authors. The sample documents are made up.
+MIT (see [LICENSE](LICENSE)). Readings link to their original authors. The sample documents are made up.
+
+Found a bug, or want to add a lab? Open an issue or a pull request. The labs must keep passing `python tools/run_all_labs.py`.

@@ -1,0 +1,15 @@
+name: labs
+on: [push, pull_request]
+jobs:
+  run-labs:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Run all labs in mock mode (no network, no keys)
+        run: python tools/run_all_labs.py
