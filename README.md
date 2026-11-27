@@ -4,7 +4,7 @@
 
 A hands-on course for engineers who want to understand AI agents properly. It starts with one LLM call and builds up to harnesses, context engineering, guardrails, evals and self-improving agents.
 
-- **18 lessons in 6 levels.** Each has a short guide, a runnable lab, exercises, readings and self-check questions.
+- **19 lessons in 6 levels.** Each has a short guide, a runnable lab, exercises, readings and self-check questions.
 - **Its own small library, `agentlab/`.** About 700 lines of plain Python, with every part short enough to read in one sitting. No frameworks, no dependencies.
 - **Runs offline by default.** Every lab has a deterministic mock model, so you can learn the mechanics with no API key. Switch to a real model with one environment variable.
 - **One master tracker** (`TRACKER.md`) for your progress. Copy it, tick boxes, and check your percentage with `python tools/progress.py`.
@@ -47,6 +47,7 @@ In real mode, the model's choices replace the scripted mock. Expect it to break 
 | 5. Quality and operations | L13 Evals · L14 Observability and cost | Prove an agent works, and know its cost per successful task |
 | 6. Advanced | L15 Multi-agent · L16 Self-improving agents · L17 Reasoning and verification | Use the newest patterns, and judge their claims |
 | Capstone | L18 One agent, end to end, measured | Ship one small agent with real evals |
+| Bridge (optional) | L19 From agentlab to frameworks | Rebuild the same agent in LangGraph, the OpenAI Agents SDK, smolagents and the Claude Agent SDK, and choose between them |
 
 Full plan: [CURRICULUM.md](CURRICULUM.md). Progress: [TRACKER.md](TRACKER.md).
 
@@ -62,8 +63,8 @@ Full plan: [CURRICULUM.md](CURRICULUM.md). Progress: [TRACKER.md](TRACKER.md).
 ```
 agentlab/        the library: llm, tools, agent loop, trace, context, memory,
                  retrieval (BM25), checkpoint, guard, evals
-lessons/         L01–L18 guides
-labs/            l01–l18 runnable labs (mock by default)
+lessons/         L01–L19 guides
+labs/            l01–l18 runnable labs (mock by default); l19a–d optional framework labs
 data/docs/       small sample documents (one contains a prompt injection on purpose)
 tools/           progress.py, run_all_labs.py
 TRACKER.md       master tracker: copy and tick
@@ -71,7 +72,7 @@ TRACKER.md       master tracker: copy and tick
 
 ## Principles behind the course
 
-- **Write the loop yourself once.** Then frameworks are a convenience, not magic.
+- **Write the loop yourself once.** Then frameworks are a convenience, not magic. Lesson 19 maps every concept to four popular frameworks, so you can use what you learned at work.
 - **Workflows before agents.** Add autonomy only when you can measure what it buys.
 - **The harness matters as much as the model.** Tools, context, state, permissions and evals decide reliability.
 - **Measure.** Cost per successful task, pass^k, and confidence intervals. One demo proves little.

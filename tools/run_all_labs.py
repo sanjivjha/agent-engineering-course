@@ -5,7 +5,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-labs = sorted((Path(__file__).resolve().parent.parent / "labs").glob("l[0-9][0-9]_*.py"))
+labs = sorted((Path(__file__).resolve().parent.parent / "labs").glob("l[0-9][0-9]*_*.py"))
 env = {**os.environ, "AGENTLAB_MODE": "mock"}
 failed = []
 for lab in labs:

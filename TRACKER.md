@@ -73,6 +73,11 @@ Copy this file, or fork the repo, and tick boxes as you go (`- [x]`). Run `pytho
 - [ ] L17 lab + exercises
 - [ ] L17 check-yourself answered
 
+## Bridge to frameworks (optional)
+- [ ] L19 From agentlab to frameworks: read guide
+- [ ] L19 built the agent in at least two frameworks (real mode)
+- [ ] L19 check-yourself answered
+
 ## Capstone
 - [ ] L18 task chosen and written down
 - [ ] L18 harness built (limits, tools, context, guardrails)
